@@ -1,31 +1,19 @@
 # তারুণ্যের আলো যুব সংগঠন — ওয়েবসাইট
 
-এটি সংগঠনের ওয়েবসাইটের প্রথম প্রকাশযোগ্য সংস্করণ। মোবাইল ও কম্পিউটার—দুই জায়গাতেই ব্যবহার উপযোগী।
-
 ## ফাইল
-- `index.html` — ওয়েবসাইটের পেজ ও লেখা
-- `styles.css` — ডিজাইন
-- `app.js` — মোবাইল মেনু ও ছোট ইন্টারঅ্যাকশন
-- `supabase_schema.sql` — ভবিষ্যৎ ডেটাবেসের প্রাথমিক কাঠামো
+- `index.html` — ওয়েবসাইটের মূল পৃষ্ঠা
+- `style.css` — ডিজাইন ও মোবাইল রেসপনসিভ স্টাইল
+- `script.js` — মোবাইল মেনু ও ফুটারের বছর
 
-## GitHub-এ আপলোড করার নিয়ম
-1. ZIP ফাইলটি Extract/Unzip করুন।
-2. GitHub-এ `tarunneralo` repository খুলুন।
-3. **Add file → Upload files** চাপুন।
-4. Extract করা ফোল্ডারের ভেতরের সব ফাইল (`index.html`, `styles.css`, `app.js`, `README.md`, `supabase_schema.sql`) আপলোড করুন। ফোল্ডারের ভেতরে আরেকটি `tarunneralo_website` ফোল্ডার যেন তৈরি না হয়।
-5. নিচে **Commit changes** চাপুন।
-6. Repository-র **Settings → Pages** খুলুন।
-7. **Deploy from a branch** নির্বাচন করুন; Branch `main`, Folder `/ (root)` দিয়ে Save করুন।
-8. কিছুক্ষণ পর GitHub Pages-এ প্রকাশিত ঠিকানা দেখাবে।
+## GitHub Pages
+Repository Settings → Pages → Deploy from a branch → `main` → `/(root)` → Save.
 
-## গুরুত্বপূর্ণ নিরাপত্তা নোট
-এই সংস্করণটি প্রকাশযোগ্য ওয়েবসাইটের ফ্রন্টএন্ড। এতে এখনো বাস্তব Admin login, অনলাইন সদস্য নিবন্ধন জমা, ডেটাবেস, QR-ভিত্তিক সদস্য যাচাই চালু নেই। এগুলো চালুর আগে Supabase project, authentication, storage এবং Row Level Security নীতিমালা সেট করতে হবে। কোনো ব্যক্তিগত সদস্যতথ্য সরাসরি HTML/JavaScript-এ প্রকাশ করবেন না। QR যাচাই পাতায় কেবল অনুমোদিত সীমিত তথ্য দেখানো উচিত।
+প্রকাশের ঠিকানা:
+https://tarunneraloyouthorganization-prog.github.io/tarunneralo/
 
-## সংগঠনের তথ্য
-- নাম: তারুণ্যের আলো যুব সংগঠন
-- English: Tarunner Alo Youth Organization
-- নিবন্ধন: যুউঅ/ফরিদ-৬৪
-- প্রতিষ্ঠা: ১৫ জানুয়ারি ২০২০
-- ঠিকানা: সদরপুর, ফরিদপুর
-- ইমেইল: tarunneraloyouthorganization@gmail.com
-- স্লোগান: সবাই মিলে করব কাজ, গড়ব মোরা মাদকমুক্ত সমাজ।
+## গুরুত্বপূর্ণ
+- সঠিক প্রতিষ্ঠাকাল: **১৫ জানুয়ারি ২০২০**
+- নিবন্ধন নম্বর: **যুউঅ/ফরিদ-৬৪**
+- ইমেইল: **tarunneraloyouthorganization@gmail.com**
+
+এই সংস্করণটি একটি প্রকাশযোগ্য স্ট্যাটিক পরিচিতিমূলক ওয়েবসাইট। Admin Panel, নিরাপদ সদস্য ডেটাবেস, লগইন, ID Card এবং QR যাচাইয়ের জন্য আলাদা backend ও নিরাপত্তা কনফিগারেশন এখনো যুক্ত করতে হবে। ব্যক্তিগত সদস্যতথ্য প্রকাশ্যে আপলোড করবেন না।
