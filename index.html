@@ -1,129 +1,66 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="bn">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="তারুণ্যের আলো যুব সংগঠন — সবাই মিলে করব কাজ, গড়ব মোরা মাদকমুক্ত সমাজ।">
-  <title>তারুণ্যের আলো যুব সংগঠন</title>
-  <link rel="stylesheet" href="style.css">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="তারুণ্যের আলো যুব সংগঠন — সবাই মিলে করব কাজ, গড়ব মোরা মাদকমুক্ত সমাজ।">
+<title>তারুণ্যের আলো যুব সংগঠন</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;500;600;700&family=Noto+Serif+Bengali:wght@600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <header class="site-header">
-    <div class="container nav-wrap">
-      <a class="brand" href="#home" aria-label="হোম">
-        <span class="brand-mark">তা</span>
-        <span><strong>তারুণ্যের আলো</strong><small>যুব সংগঠন</small></span>
-      </a>
-      <button class="menu-toggle" id="menuToggle" aria-label="মেনু খুলুন">☰</button>
-      <nav id="mainNav">
-        <a href="#home">হোম</a>
-        <a href="#about">আমাদের সম্পর্কে</a>
-        <a href="#activities">কার্যক্রম</a>
-        <a href="#committee">কমিটি</a>
-        <a href="#contact">যোগাযোগ</a>
-      </nav>
-    </div>
-  </header>
-
-  <main>
-    <section class="hero" id="home">
-      <div class="container hero-content">
-        <span class="eyebrow">সেবাই আমাদের অঙ্গীকার</span>
-        <h1>তারুণ্যের আলো<br><em>যুব সংগঠন</em></h1>
-        <p class="hero-subtitle">সবাই মিলে করব কাজ, গড়ব মোরা মাদকমুক্ত সমাজ।</p>
-        <div class="hero-actions">
-          <a class="btn btn-primary" href="#about">সংগঠন সম্পর্কে জানুন</a>
-          <a class="btn btn-outline" href="#contact">যোগাযোগ করুন</a>
-        </div>
-        <div class="hero-note">প্রতিষ্ঠিত: ১৫ জানুয়ারি ২০২০ <span>•</span> সদরপুর, ফরিদপুর</div>
-      </div>
-      <div class="hero-decoration" aria-hidden="true">✦</div>
-    </section>
-
-    <section class="quick-facts">
-      <div class="container facts-grid">
-        <div><strong>২০২০</strong><span>প্রতিষ্ঠার বছর</span></div>
-        <div><strong>যুউঅ/ফরিদ-৬৪</strong><span>নিবন্ধন নম্বর</span></div>
-        <div><strong>সদরপুর</strong><span>কর্মএলাকা</span></div>
-      </div>
-    </section>
-
-    <section class="section" id="about">
-      <div class="container two-col">
-        <div>
-          <span class="section-kicker">আমাদের পরিচয়</span>
-          <h2>একটি সুন্দর সমাজ গড়ার প্রত্যয়ে</h2>
-        </div>
-        <div class="about-copy">
-          <p>তারুণ্যের আলো যুব সংগঠন একটি স্বেচ্ছাসেবী যুব সংগঠন। মানবিক কাজ, সামাজিক সচেতনতা, তরুণদের ইতিবাচক অংশগ্রহণ এবং সমাজকল্যাণমূলক উদ্যোগের মাধ্যমে সুন্দর সমাজ গড়াই আমাদের লক্ষ্য।</p>
-          <p>আমাদের অঙ্গীকার—ঐক্য, মানবতা, দায়িত্ববোধ ও স্বেচ্ছাসেবার মাধ্যমে মানুষের পাশে থাকা।</p>
-          <div class="registration">নিবন্ধন নম্বর: <strong>যুউঅ/ফরিদ-৬৪</strong></div>
-        </div>
-      </div>
-    </section>
-
-    <section class="section section-soft" id="activities">
-      <div class="container">
-        <div class="section-heading">
-          <span class="section-kicker">আমাদের উদ্যোগ</span>
-          <h2>সামাজিক কার্যক্রম</h2>
-          <p>মানুষের কল্যাণে সম্মিলিতভাবে কাজ করাই আমাদের লক্ষ্য।</p>
-        </div>
-        <div class="activity-grid">
-          <article class="activity-card"><span class="activity-icon">♥</span><h3>রক্তদান</h3><p>জরুরি প্রয়োজনে রক্তদানে সচেতনতা ও স্বেচ্ছাসেবী উদ্যোগ।</p></article>
-          <article class="activity-card"><span class="activity-icon">❄</span><h3>শীতবস্ত্র বিতরণ</h3><p>শীতার্ত ও অসহায় মানুষের পাশে দাঁড়ানোর উদ্যোগ।</p></article>
-          <article class="activity-card"><span class="activity-icon">✦</span><h3>সামাজিক সচেতনতা</h3><p>মাদকমুক্ত সমাজ ও ইতিবাচক সামাজিক পরিবর্তনে প্রচারণা।</p></article>
-          <article class="activity-card"><span class="activity-icon">☘</span><h3>মানবিক সহায়তা</h3><p>সামর্থ্য অনুযায়ী অসহায় ও সুবিধাবঞ্চিত মানুষের পাশে থাকা।</p></article>
-        </div>
-      </div>
-    </section>
-
-    <section class="section" id="committee">
-      <div class="container committee-panel">
-        <div>
-          <span class="section-kicker">সংগঠনের কাঠামো</span>
-          <h2>কমিটি ও সদস্যবৃন্দ</h2>
-          <p>সংগঠনের কার্যনির্বাহী কমিটি, উপদেষ্টা মণ্ডলী, সাধারণ সদস্য এবং প্রবাসী সদস্যদের তথ্য এখানে প্রকাশ করা হবে।</p>
-        </div>
-        <div class="committee-placeholder">
-          <span class="placeholder-icon">◎</span>
-          <strong>সদস্য তালিকা হালনাগাদ করা হচ্ছে</strong>
-          <small>অনুমোদিত নাম ও পদবী যুক্ত হলে এখানে দেখা যাবে।</small>
-        </div>
-      </div>
-    </section>
-
-    <section class="contact-section" id="contact">
-      <div class="container contact-layout">
-        <div>
-          <span class="section-kicker light">যোগাযোগ</span>
-          <h2>আমাদের সঙ্গে যুক্ত হোন</h2>
-          <p>সংগঠনের কার্যক্রম, সদস্য হওয়া অথবা সহযোগিতার বিষয়ে যোগাযোগ করুন।</p>
-          <div class="contact-detail"><span>ইমেইল</span><a href="mailto:tarunneraloyouthorganization@gmail.com">tarunneraloyouthorganization@gmail.com</a></div>
-          <div class="contact-detail"><span>ঠিকানা</span><strong>সদরপুর, ফরিদপুর, বাংলাদেশ</strong></div>
-        </div>
-        <div class="contact-card">
-          <h3>মোবাইল যোগাযোগ</h3>
-          <div class="phone-row">
-            <strong>+8801772-214954</strong>
-            <div><a href="tel:+8801772214954">কল</a><a target="_blank" rel="noopener" href="https://wa.me/8801772214954">WhatsApp</a></div>
-          </div>
-          <div class="phone-row">
-            <strong>+8801799-694649</strong>
-            <div><a href="tel:+8801799694649">কল</a><a target="_blank" rel="noopener" href="https://wa.me/8801799694649">WhatsApp</a></div>
-          </div>
-          <p class="small-note">WhatsApp ব্যবহার করতে নম্বরটিতে WhatsApp চালু থাকতে হবে।</p>
-        </div>
-      </div>
-    </section>
-  </main>
-
-  <footer>
-    <div class="container footer-inner">
-      <div><strong>তারুণ্যের আলো যুব সংগঠন</strong><p>সবাই মিলে করব কাজ, গড়ব মোরা মাদকমুক্ত সমাজ।</p></div>
-      <div class="footer-meta">নিবন্ধন: যুউঅ/ফরিদ-৬৪<br>© <span id="year"></span> সর্বস্বত্ব সংরক্ষিত</div>
-    </div>
-  </footer>
-  <script src="script.js"></script>
-</body>
-</html>
+<div class="topline"><div class="wrap top-inner"><span>সদরপুর, ফরিদপুর, বাংলাদেশ</span><span>নিবন্ধন নং: যুউঅ/ফরিদ-৬৪</span></div></div>
+<header class="header">
+  <div class="wrap nav">
+    <a class="identity" href="#home"><span class="logo">ত<span>আ</span></span><span class="id-text"><b>তারুণ্যের আলো</b><small>যুব সংগঠন</small></span></a>
+    <button class="nav-toggle" id="navToggle" aria-label="মেনু">☰</button>
+    <nav id="navLinks">
+      <a href="#home">হোম</a><a href="#about">আমাদের সম্পর্কে</a><a href="#work">কার্যক্রম</a><a href="#membership">সদস্য হোন</a><a href="#contact" class="nav-cta">যোগাযোগ</a>
+    </nav>
+  </div>
+</header>
+<main>
+<section class="hero" id="home">
+ <div class="hero-glow"></div><div class="wrap hero-grid">
+  <div class="hero-copy">
+   <div class="eyebrow"><i></i> মানবতা • ঐক্য • স্বেচ্ছাসেবা</div>
+   <h1>আলোর পথে<br><em>তারুণ্যের অঙ্গীকার</em></h1>
+   <p class="hero-org">তারুণ্যের আলো যুব সংগঠন</p>
+   <p class="hero-desc">মানবিকতা, সামাজিক সচেতনতা ও স্বেচ্ছাসেবার শক্তিতে গড়ে তুলি সুন্দর, নিরাপদ ও মাদকমুক্ত সমাজ।</p>
+   <div class="hero-buttons"><a class="button button-gold" href="#about">আমাদের সম্পর্কে জানুন <span>↗</span></a><a class="button button-ghost" href="#membership">সদস্য হতে চাই</a></div>
+   <div class="hero-slogan">“সবাই মিলে করব কাজ, গড়ব মোরা মাদকমুক্ত সমাজ।”</div>
+  </div>
+  <div class="hero-art" aria-label="তারুণ্য ও সমাজসেবার প্রতীকী নকশা">
+    <div class="art-ring ring-one"></div><div class="art-ring ring-two"></div>
+    <div class="art-center"><span class="sun">✦</span><strong>তারুণ্যের<br>আলো</strong><small>যুব সংগঠন</small></div>
+    <div class="art-tag tag-top">মানবিক উদ্যোগ</div><div class="art-tag tag-bottom">প্রতিষ্ঠিত ২০২০</div>
+  </div>
+ </div>
+ <div class="hero-bottom"><div class="wrap bottom-inner"><span>প্রতিষ্ঠিত: ১৫ জানুয়ারি ২০২০</span><span class="bottom-line"></span><span>সদরপুর • ফরিদপুর</span></div></div>
+</section>
+<section class="stats"><div class="wrap stats-grid">
+ <div><b>২০২০</b><span>প্রতিষ্ঠার বছর</span></div><div><b>যুউঅ/ফরিদ-৬৪</b><span>নিবন্ধন নম্বর</span></div><div><b>মানবসেবা</b><span>আমাদের অঙ্গীকার</span></div>
+</div></section>
+<section class="section about" id="about"><div class="wrap about-grid">
+ <div class="section-label">আমাদের পরিচয় <span>01 / ABOUT</span></div>
+ <div><h2>একসাথে এগিয়ে যাই,<br><em>সমাজের কল্যাণে।</em></h2><p>তারুণ্যের আলো যুব সংগঠন একটি স্বেচ্ছাসেবী যুব সংগঠন। তরুণদের ইতিবাচক অংশগ্রহণ, মানবিক উদ্যোগ ও সামাজিক সচেতনতার মাধ্যমে মানুষের পাশে দাঁড়ানো এবং সুন্দর সমাজ গড়াই আমাদের লক্ষ্য।</p><p>ঐক্য, দায়িত্ববোধ ও মানবিক মূল্যবোধকে সঙ্গে নিয়ে আমরা কাজ করতে চাই—নিজেদের এলাকা থেকে শুরু করে বৃহত্তর সমাজের কল্যাণে।</p><div class="about-note"><span>✦</span><b>আমাদের অঙ্গীকার:</b> মানুষের পাশে থাকা, ভালো কাজে সবাইকে যুক্ত করা।</div></div>
+ </div></section>
+<section class="section works" id="work"><div class="wrap">
+ <div class="section-head"><div><div class="section-label">আমাদের উদ্যোগ <span>02 / ACTIVITIES</span></div><h2>কাজের মাধ্যমে <em>পরিবর্তন</em></h2></div><p>সমাজের প্রয়োজনকে গুরুত্ব দিয়ে<br>আমাদের স্বেচ্ছাসেবী কার্যক্রম।</p></div>
+ <div class="work-grid">
+  <article class="work-card"><div class="work-number">01</div><div class="work-icon">♥</div><h3>স্বেচ্ছায় রক্তদান</h3><p>রক্তদানে সচেতনতা তৈরি ও জরুরি সময়ে মানুষের পাশে দাঁড়ানো।</p><span class="card-arrow">↗</span></article>
+  <article class="work-card"><div class="work-number">02</div><div class="work-icon">❄</div><h3>শীতবস্ত্র বিতরণ</h3><p>শীতার্ত ও অসহায় মানুষের জন্য সহমর্মিতার হাত বাড়িয়ে দেওয়া।</p><span class="card-arrow">↗</span></article>
+  <article class="work-card"><div class="work-number">03</div><div class="work-icon">✳</div><h3>সামাজিক সচেতনতা</h3><p>মাদকমুক্ত সমাজ ও ইতিবাচক পরিবর্তনে সচেতনতামূলক উদ্যোগ।</p><span class="card-arrow">↗</span></article>
+  <article class="work-card"><div class="work-number">04</div><div class="work-icon">☘</div><h3>মানবিক সহায়তা</h3><p>সামর্থ্য অনুযায়ী অসহায় ও সুবিধাবঞ্চিত মানুষের পাশে থাকা।</p><span class="card-arrow">↗</span></article>
+ </div></div></section>
+<section class="join" id="membership"><div class="wrap join-inner"><div><div class="section-label light-label">একসাথে কাজ করি <span>03 / JOIN US</span></div><h2>আপনিও হতে পারেন<br><em>পরিবর্তনের অংশ।</em></h2><p>মানবিক কাজে যুক্ত হতে এবং সংগঠনের সদস্যপদ সম্পর্কে জানতে আমাদের সঙ্গে যোগাযোগ করুন।</p></div><a class="button button-dark" href="mailto:tarunneraloyouthorganization@gmail.com?subject=সদস্য হওয়ার বিষয়ে জানতে চাই">সদস্যপদ সম্পর্কে জানুন <span>↗</span></a></div></section>
+<section class="section committee"><div class="wrap committee-inner"><div><div class="section-label">আমাদের পরিবার <span>04 / MEMBERS</span></div><h2>সদস্য ও <em>কমিটি</em></h2><p>কার্যনির্বাহী কমিটি, উপদেষ্টা মণ্ডলী, সাধারণ সদস্য ও প্রবাসী সদস্যদের তথ্য পর্যায়ক্রমে এখানে প্রকাশ করা হবে।</p></div><div class="member-box"><div class="member-symbol">◎</div><b>সদস্য তালিকা প্রস্তুত করা হচ্ছে</b><span>অনুমোদিত তথ্য যুক্ত হলে এই অংশ হালনাগাদ হবে।</span></div></div></section>
+<section class="contact" id="contact"><div class="wrap contact-grid"><div><div class="section-label light-label">যোগাযোগ করুন <span>05 / CONTACT</span></div><h2>ভালো কাজের শুরু<br><em>একটি যোগাযোগে।</em></h2><p>সংগঠনের কার্যক্রম, সদস্যপদ অথবা সহযোগিতার বিষয়ে আমাদের সঙ্গে কথা বলুন।</p><div class="contact-email"><small>ইমেইল</small><a href="mailto:tarunneraloyouthorganization@gmail.com">tarunneraloyouthorganization@gmail.com</a></div><div class="contact-email"><small>ঠিকানা</small><b>সদরপুর, ফরিদপুর, বাংলাদেশ</b></div></div>
+ <div class="contact-panel"><h3>সরাসরি যোগাযোগ</h3><div class="contact-row"><div><small>মোবাইল ০১</small><b>+8801772-214954</b></div><div class="contact-actions"><a href="tel:+8801772214954">কল করুন</a><a href="https://wa.me/8801772214954" target="_blank" rel="noopener">WhatsApp</a></div></div><div class="contact-row"><div><small>মোবাইল ০২</small><b>+8801799-694649</b></div><div class="contact-actions"><a href="tel:+8801799694649">কল করুন</a><a href="https://wa.me/8801799694649" target="_blank" rel="noopener">WhatsApp</a></div></div><small class="hint">WhatsApp বাটন ব্যবহার করতে সংশ্লিষ্ট নম্বরে WhatsApp চালু থাকতে হবে।</small></div>
+ </div></section>
+</main>
+<footer><div class="wrap footer"><div class="identity footer-id"><span class="logo">ত<span>আ</span></span><span class="id-text"><b>তারুণ্যের আলো</b><small>যুব সংগঠন</small></span></div><p>“সবাই মিলে করব কাজ, গড়ব মোরা মাদকমুক্ত সমাজ।”</p><div class="copyright">নিবন্ধন: যুউঅ/ফরিদ-৬৪<br>© <span id="year"></span> তারুণ্যের আলো যুব সংগঠন</div></div></footer>
+<script src="script.js"></script>
+</body></html>
